@@ -46,6 +46,12 @@ dependencies:
   crypto: ^3.0.6
   path_provider: ^2.1.5
 
+  # PDF viewer
+  flutter_pdfview: ^1.4.3
+
+  # Secure storage for encryption keys
+  flutter_secure_storage: ^9.2.2
+
 dev_dependencies:
   flutter_test:
     sdk: flutter

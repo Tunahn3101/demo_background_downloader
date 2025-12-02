@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 import '../controllers/download_controller.dart';
-import 'download_page.dart';
+import 'settings_page.dart';
 
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});
@@ -47,7 +47,8 @@ class _LoginPageState extends State<LoginPage> {
 
                   // tạo DownloadController với userId
                   Get.put(DownloadController(userId: userId));
-                  Get.off(() => const DownloadPage());
+                  // Điều hướng đến Settings page thay vì Download page
+                  Get.off(() => const SettingsPage());
                 },
                 child: const Text('Tiếp tục'),
               ),
